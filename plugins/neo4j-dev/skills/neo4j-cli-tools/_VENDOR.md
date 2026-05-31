@@ -5,8 +5,8 @@ edits will be overwritten on the next `scripts/sync-vendored.sh` run.
 
 - **Source repo**: https://github.com/neo4j-contrib/neo4j-skills
 - **Source path**: `neo4j-cli-tools-skill`
-- **Pinned commit**: 3afa4c97c6ad66df5e3ad3874917e434421d6a5e
-- **Synced at**: 2026-05-22T05:36:18Z
+- **Pinned commit**: 821e943885db02d3bfdf2c5491cf65ed3d1bbb7d
+- **Synced at**: 2026-05-31T16:25:20Z
 - **License**: see `../_vendored/LICENSES/neo4j-skills-LICENSE`
 
 **Path rewrite**: during sync, bundled-script paths under the skill folder
