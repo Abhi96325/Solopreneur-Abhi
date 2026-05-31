@@ -5,8 +5,8 @@ edits will be overwritten on the next `scripts/sync-vendored.sh` run.
 
 - **Source repo**: https://github.com/alirezarezvani/claude-skills
 - **Source path**: `engineering-team/skills/senior-prompt-engineer`
-- **Pinned commit**: bd3d06056596d345dd7fdff3d961d2f6a8e60ea2
-- **Synced at**: 2026-05-23T10:16:25Z
+- **Pinned commit**: 56d41613d1ca1e2b0614a19c3816ec97a6159ec2
+- **Synced at**: 2026-05-31T16:25:21Z
 - **License**: see `../_vendored/LICENSES/claude-skills-LICENSE`
 
 **Path rewrite**: during sync, bundled-script paths under the skill folder
