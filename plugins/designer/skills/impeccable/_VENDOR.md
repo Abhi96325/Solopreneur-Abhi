@@ -5,8 +5,8 @@ edits will be overwritten on the next `scripts/sync-vendored.sh` run.
 
 - **Source repo**: https://github.com/pbakaus/impeccable
 - **Source path**: `.claude/skills/impeccable`
-- **Pinned commit**: 84135db0e6bdd58d22828f7bc8331cae7bde3e7f
-- **Synced at**: 2026-05-23T10:16:24Z
+- **Pinned commit**: b913668ba4d25b95c4a62278d3637837e9d2c6d9
+- **Synced at**: 2026-05-31T16:25:23Z
 - **License**: see `../_vendored/LICENSES/impeccable-LICENSE`
 
 **Path rewrite**: during sync, bundled-script paths under the skill folder
