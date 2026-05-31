@@ -5,8 +5,8 @@ edits will be overwritten on the next `scripts/sync-vendored.sh` run.
 
 - **Source repo**: https://github.com/Leonxlnx/taste-skill
 - **Source path**: `skills/output-skill`
-- **Pinned commit**: c8075169cd63d1430bbf492dd4ddd478ea9fa4da
-- **Synced at**: 2026-05-23T10:16:23Z
+- **Pinned commit**: 3c7017d636c3a4aad378433ea6d0cfa6c921da4a
+- **Synced at**: 2026-05-31T16:25:22Z
 - **License**: (none — upstream has no LICENSE file as of sync)
 
 **Path rewrite**: during sync, bundled-script paths under the skill folder
