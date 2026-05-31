@@ -5,8 +5,8 @@ edits will be overwritten on the next `scripts/sync-vendored.sh` run.
 
 - **Source repo**: https://github.com/wshobson/agents
 - **Source path**: `plugins/ui-design/skills/mobile-android-design`
-- **Pinned commit**: cbcde3f1f4309f023095181d3e591f983ec7c95d
-- **Synced at**: 2026-05-23T10:16:38Z
+- **Pinned commit**: 0818067b4ecad18c234b2ae427cc44f2053792d4
+- **Synced at**: 2026-05-31T16:25:29Z
 - **License**: see `../_vendored/LICENSES/wshobson-agents-LICENSE`
 
 **Path rewrite**: during sync, bundled-script paths under the skill folder

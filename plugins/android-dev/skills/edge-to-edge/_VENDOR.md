@@ -6,7 +6,7 @@ edits will be overwritten on the next `scripts/sync-vendored.sh` run.
 - **Source repo**: https://github.com/android/skills
 - **Source path**: `system/edge-to-edge`
 - **Pinned commit**: a8f3525d5a1f7fe250fecd0fca43a87755433c8f
-- **Synced at**: 2026-05-23T10:16:40Z
+- **Synced at**: 2026-05-31T16:25:32Z
 - **License**: see `../_vendored/LICENSES/android-skills-LICENSE.txt`
 
 **Path rewrite**: during sync, bundled-script paths under the skill folder
